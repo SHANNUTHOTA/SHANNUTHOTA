@@ -1,4 +1,4 @@
-# Thota Shanmukha Sai 🚀
+# Thota Shanmukha Sai 
 ### Full-Stack Web, IoT & Blockchain Developer
 
 <p align="left">
